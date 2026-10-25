@@ -9,7 +9,7 @@
 ## 🗓️ Recent Activity
 
 <!--START_SECTION:activity-->
-| **UE5-MCP-VR-Orchestrator** | 언리얼 VR기반 LLM NPC 구현 진행중| Enreal Engine |  [🔗 GitHub](https://github.com/jukanmi/UE5-MCP-VR-Orchestrator) |
+| **UE5-MCP-VR-Orchestrator** | 언리얼 VR기반 LLM NPC 구현 진행중| Enreal Engine |
 <!--END_SECTION:activity-->
 ---
 
