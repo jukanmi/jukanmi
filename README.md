@@ -57,9 +57,13 @@
 
 | **Study Repository** | 개인 공부 웹사이트 | naverblog | [🔗 Naver](https://blog.naver.com/trailer_) | 2022-07-11 ~
 
+| **Develop history** | 개발 현황 및 최신기술 정리용 블로그 | tistory | [🔗 Tistory](https://jukanmi.tistory.com/) | 2026-05-03 ~
+
 | **spaceInvader game** | 팀 합작 게임 | Java | [🔗 GitHub](https://github.com/math-odd/annoyingpotatoes) | 2023-10-08 ~ 2023-12-04
 
 | **Algorithm Study** | 코딩테스트 대비 문제풀이 | C/C++, Python | [🔗 GitHub](https://github.com/jukanmi/baekjjoon) | 2022-09-16 ~ 
+
+
 
 ---
 
@@ -78,7 +82,6 @@ SQL Developer
 ## 📬 Contact
 
 - Email: trailer@hanyang.ac.kr
-- 
-- Blog: [NaverBlog](https://blog.naver.com/trailer_)
+- Blog: [🔗 Tistory](https://jukanmi.tistory.com/)
 
 ---
