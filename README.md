@@ -1,16 +1,18 @@
-**AI Developer | Problem Solver | Tech Enthusiast**
+**Game · AI Developer | Unreal / Unity / LLM**
 
-안녕하세요. 저는 **AI 신기능을 누구보다 빠르게 접목시켜 능률 향상을 도모하는 개발자**입니다.
-현재 LLM을 활용한 VR세계 NPC 구현프로젝트를 진행중에 있습니다.
-
-
+안녕하세요. 한양대학교 ERICA 컴퓨터학과에서 게임과 AI를 함께 공부하고 있습니다.
+지금은 언리얼 엔진 5와 로컬 LLM으로 VR 세계에서 대화하고 행동하는 NPC를 만들고 있습니다.
 
 ---
+
 ## 🗓️ Recent Activity
 
 <!--START_SECTION:activity-->
-| **UE5-MCP-VR-Orchestrator** | 언리얼 VR기반 LLM NPC 구현 진행중| Enreal Engine |
+| 프로젝트 | 내용 | 기술 |
+| :-- | :-- | :-- |
+| **UE5-MCP-VR-Orchestrator** | 언리얼 VR 기반 LLM NPC 구현 진행 중 | Unreal Engine 5, C++, LLM |
 <!--END_SECTION:activity-->
+
 ---
 
 ## 📌 My PS Stats
@@ -21,61 +23,63 @@
 
 ## 🔧 Tech Stack
 
-**Languages**  
-
-![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white)
+**Languages**
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=C%2B%2B&logoColor=white)
-
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white)
 
-**Backend**  
+**Game & Graphics**
 
-**Database**  
+![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+
+**AI & Backend**
+
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+**Database**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
-**Tools & DevOps**  
+**Tools & DevOps**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
 ![Notion](https://img.shields.io/badge/Notion-000000?style=flat&logo=notion&logoColor=white)
-
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=Visual%20Studio&logoColor=white)
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=flat-square&logo=%20Studio%20Code&logoColor=white)
+---
 
 ## 📁 Featured Projects
 
 ![게임서바이벌](https://github.com/user-attachments/assets/c4b129cb-73f3-4e95-956d-dccc8be65cd9)
 
+| 프로젝트 | 내용 | 기술 | 링크 | 기간 |
+| :-- | :-- | :-- | :-- | :-- |
+| **VR LLM NPC** | 언리얼 VR에서 로컬 LLM으로 대화·행동하는 NPC | Unreal Engine 5, C++ | 비공개 | 2026 ~ |
+| **PlayGround** | 노드 지도 기반 벨트스크롤 로그라이크 | Unity, C# | [🔗 GitHub](https://github.com/jukanmi/Prototype) | 2026 ~ |
+| **StatLog** | AI가 학습 로그를 분석해 스탯으로 보여주는 게임형 자기개발 앱 | FastAPI, Ollama, React, TypeScript | [🔗 GitHub](https://github.com/jukanmi/Statlog) | 2026-03 ~ 2026-06 |
+| **Developer survival** | 뱀파이어 서바이버류 | Pygame | [🔗 GitHub](https://github.com/plmokn5w/Team-CTRL) | 2022-11-17 ~ 2022-12-15 |
+| **spaceInvader game** | 팀 합작 게임 | Java | [🔗 GitHub](https://github.com/math-odd/annoyingpotatoes) | 2023-10-08 ~ 2023-12-04 |
+| **Algorithm Study** | 코딩테스트 대비 문제풀이 | C/C++, Python | [🔗 GitHub](https://github.com/jukanmi/baekjjoon) | 2022-09-16 ~ |
 
-| **Developer survival** | 뱀파이어 서바이버류 | Pygame | [🔗 GitHub](https://github.com/plmokn5w/Team-CTRL) | 2022-12-03 ~ 2022-12-15
+**Blogs**
 
-
-| **Study Repository** | 개인 공부 웹사이트 | naverblog | [🔗 Naver](https://blog.naver.com/trailer_) | 2022-07-11 ~
-
-| **Develop history** | 개발 현황 및 최신기술 정리용 블로그 | tistory | [🔗 Tistory](https://jukanmi.tistory.com/) | 2026-05-03 ~
-
-| **spaceInvader game** | 팀 합작 게임 | Java | [🔗 GitHub](https://github.com/math-odd/annoyingpotatoes) | 2023-10-08 ~ 2023-12-04
-
-| **Algorithm Study** | 코딩테스트 대비 문제풀이 | C/C++, Python | [🔗 GitHub](https://github.com/jukanmi/baekjjoon) | 2022-09-16 ~ 
-
-
-
----
-
-
+| 이름 | 내용 | 링크 | 기간 |
+| :-- | :-- | :-- | :-- |
+| **Develop history** | 개발 현황 및 최신기술 정리 | [🔗 Tistory](https://jukanmi.tistory.com/) | 2026-05-03 ~ |
+| **Study Repository** | 개인 공부 | [🔗 Naver](https://blog.naver.com/trailer_) | 2022-07-11 ~ |
 
 ---
 
-##  My License
+## 🏅 License
 
-컴퓨터 활용능력 1급
-
-SQL Developer
+- 컴퓨터활용능력 1급
+- SQL Developer
 
 ---
 
@@ -83,5 +87,3 @@ SQL Developer
 
 - Email: trailer@hanyang.ac.kr
 - Blog: [🔗 Tistory](https://jukanmi.tistory.com/)
-
----
