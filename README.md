@@ -1,5 +1,3 @@
-
-
 **Game · AI Developer | Unreal / Unity / LLM**
 
 안녕하세요. 한양대학교 ERICA 컴퓨터학과에서 게임과 AI를 함께 공부하고 있습니다.
@@ -57,6 +55,48 @@
 ---
 
 ## 📁 Featured Projects
+
+**VR LLM NPC**  (프로토타입)
+
+- 문 열기
+
+
+
+https://github.com/user-attachments/assets/100e2700-605d-4803-91a3-8f52869c18ee
+
+
+
+- 말 걸기: "hi?"에 NPC가 대답하고 길드 안내를 고름
+
+
+
+https://github.com/user-attachments/assets/500db621-5eaf-4284-965d-f52b5b5c5cc7
+
+
+
+- 상자에서 꺼낸 빵을 NPC에게 손으로 건네기
+
+
+
+https://github.com/user-attachments/assets/127eb406-2ccb-4a08-ae62-1204a9cc366b
+
+
+
+- 윈치를 돌려 성문 열기
+
+
+
+https://github.com/user-attachments/assets/16e3cf59-86e4-4f91-818b-edc6ed7ed7a8
+
+
+
+- 글록을 쥐고 오크와 전투
+
+
+
+https://github.com/user-attachments/assets/5fc64414-352a-43ad-8f61-661b92fd41ef
+
+
 
 **StatLog**
 
