@@ -69,8 +69,8 @@ https://github.com/user-attachments/assets/791e91e0-5075-4a73-aaee-96de7f97f401
 
 | 프로젝트 | 내용 | 기술 | 링크 | 기간 |
 | :-- | :-- | :-- | :-- | :-- |
-| **VR LLM NPC** | 언리얼 VR에서 로컬 LLM으로 대화·행동하는 NPC | Unreal Engine 5, C++ | 비공개 | 2026 ~ |
-| **PlayGround** | 노드 지도 기반 벨트스크롤 로그라이크 | Unity, C# | [🔗 GitHub](https://github.com/jukanmi/Prototype) | 2026 ~ |
+| **VR LLM NPC** | 언리얼 VR에서 로컬 LLM으로 대화·행동하는 NPC | Unreal Engine 5, C++ | 비공개 | 2026-01-17 ~ |
+| **PlayGround** | 벨트스크롤 로그라이크 | Unity, C# | [🔗 GitHub](https://github.com/jukanmi/Prototype) | 2026-07-28 ~ |
 | **StatLog** | AI가 학습 로그를 분석해 스탯으로 보여주는 게임형 자기개발 앱 | FastAPI, Ollama, React, TypeScript | [🔗 GitHub](https://github.com/jukanmi/Statlog) | 2026-03 ~ 2026-06 |
 | **Developer survival** | 뱀파이어 서바이버류 | Pygame | [🔗 GitHub](https://github.com/plmokn5w/Team-CTRL) | 2022-11-17 ~ 2022-12-15 |
 | **spaceInvader game** | 팀 합작 게임 | Java | [🔗 GitHub](https://github.com/math-odd/annoyingpotatoes) | 2023-10-08 ~ 2023-12-04 |
