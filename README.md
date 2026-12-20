@@ -1,3 +1,5 @@
+
+
 **Game · AI Developer | Unreal / Unity / LLM**
 
 안녕하세요. 한양대학교 ERICA 컴퓨터학과에서 게임과 AI를 함께 공부하고 있습니다.
@@ -56,9 +58,14 @@
 
 ## 📁 Featured Projects
 
+![StatLog](https://github.com/user-attachments/assets/a798e01a-f270-4799-b21a-4c80c8461977)
+
+-StatLog-
+
 ![게임서바이벌](https://github.com/user-attachments/assets/c4b129cb-73f3-4e95-956d-dccc8be65cd9)
 
 -Developer survival-
+
 
 | 프로젝트 | 내용 | 기술 | 링크 | 기간 |
 | :-- | :-- | :-- | :-- | :-- |
