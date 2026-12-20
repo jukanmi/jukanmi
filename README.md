@@ -1,5 +1,3 @@
-
-
 **Game · AI Developer | Unreal / Unity / LLM**
 
 안녕하세요. 한양대학교 ERICA 컴퓨터학과에서 게임과 AI를 함께 공부하고 있습니다.
@@ -58,19 +56,61 @@
 
 ## 📁 Featured Projects
 
-![StatLog](https://github.com/user-attachments/assets/a798e01a-f270-4799-b21a-4c80c8461977)
+**VR LLM NPC**  (프로토타입)
 
--StatLog-
+- 문 열기
+
+
+
+https://github.com/user-attachments/assets/100e2700-605d-4803-91a3-8f52869c18ee
+
+
+
+- 말 걸기: "hi?"에 NPC가 대답하고 길드 안내를 고름
+
+
+
+https://github.com/user-attachments/assets/500db621-5eaf-4284-965d-f52b5b5c5cc7
+
+
+
+- 상자에서 꺼낸 빵을 NPC에게 손으로 건네기
+
+
+
+https://github.com/user-attachments/assets/127eb406-2ccb-4a08-ae62-1204a9cc366b
+
+
+
+- 윈치를 돌려 성문 열기
+
+
+
+https://github.com/user-attachments/assets/16e3cf59-86e4-4f91-818b-edc6ed7ed7a8
+
+
+
+- 글록을 쥐고 오크와 전투
+
+
+
+https://github.com/user-attachments/assets/5fc64414-352a-43ad-8f61-661b92fd41ef
+
+
+
+**StatLog**
+
+https://github.com/user-attachments/assets/791e91e0-5075-4a73-aaee-96de7f97f401
+
+**Developer survival**
 
 ![게임서바이벌](https://github.com/user-attachments/assets/c4b129cb-73f3-4e95-956d-dccc8be65cd9)
-
--Developer survival-
 
 
 | 프로젝트 | 내용 | 기술 | 링크 | 기간 |
 | :-- | :-- | :-- | :-- | :-- |
-| **VR LLM NPC** | 언리얼 VR에서 로컬 LLM으로 대화·행동하는 NPC | Unreal Engine 5, C++ | 비공개 | 2026 ~ |
-| **PlayGround** | 노드 지도 기반 벨트스크롤 로그라이크 | Unity, C# | [🔗 GitHub](https://github.com/jukanmi/Prototype) | 2026 ~ |
+| **VR LLM NPC** | 언리얼 VR에서 로컬 LLM으로 대화·행동하는 NPC | Unreal Engine 5, C++ | 비공개 | 2026-01-17 ~ |
+| **PlayGround** | 벨트스크롤 로그라이크 | Unity, C# | [🔗 GitHub](https://github.com/jukanmi/Prototype) | 2026-07-28 ~ |
 | **StatLog** | AI가 학습 로그를 분석해 스탯으로 보여주는 게임형 자기개발 앱 | FastAPI, Ollama, React, TypeScript | [🔗 GitHub](https://github.com/jukanmi/Statlog) | 2026-03 ~ 2026-06 |
 | **Developer survival** | 뱀파이어 서바이버류 | Pygame | [🔗 GitHub](https://github.com/plmokn5w/Team-CTRL) | 2022-11-17 ~ 2022-12-15 |
 | **spaceInvader game** | 팀 합작 게임 | Java | [🔗 GitHub](https://github.com/math-odd/annoyingpotatoes) | 2023-10-08 ~ 2023-12-04 |
