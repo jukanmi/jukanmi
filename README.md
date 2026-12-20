@@ -66,7 +66,7 @@ https://github.com/user-attachments/assets/100e2700-605d-4803-91a3-8f52869c18ee
 
 
 
-- 말 걸기: "hi?"에 NPC가 대답하고 길드 안내를 고름
+- 말 걸기: "hi?"에 NPC가 대답함
 
 
 
